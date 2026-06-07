@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Login</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>SkillSync AI</h1>
+
+    <p>Personalized Career Roadmap Generator</p>
+
+    <form action="/" method="POST" onsubmit="return validateLogin()">
+
+        <input type="email"
+               name="email"
+               id="loginEmail"
+               placeholder="Enter Email">
+
+        <input type="password"
+               name="password"
+               id="loginPassword"
+               placeholder="Enter Password">
+
+        <button type="submit">
+            Login
+        </button>
+
+    </form>
+
+    <div class="signup">
+
+        Don't have an account?
+
+        <a href="/signup">
+            Sign Up
+        </a>
+
+    </div>
+
+    <p id="loginError" style="color:red;"></p>
+
+    <p style="color:red;">
+        {{ error }}
+    </p>
+
+</div>
+
+<script>
+
+function validateLogin(){
+
+    let email =
+    document.getElementById("loginEmail").value;
+
+    let password =
+    document.getElementById("loginPassword").value;
+
+    let error =
+    document.getElementById("loginError");
+
+    if(email == "" || password == ""){
+
+        error.innerHTML =
+        "Please enter email and password";
+
+        return false;
+    }
+
+    return true;
+}
+
+</script>
+
+</body>
+
+</html>

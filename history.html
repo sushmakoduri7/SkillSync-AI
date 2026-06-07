@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Roadmap History</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Saved Roadmaps</h1>
+
+    {% for row in roadmaps %}
+
+    <div style="
+        border:1px solid #ccc;
+        padding:15px;
+        margin:10px;
+        border-radius:10px;">
+
+        <p><b>Skills:</b> {{ row[1] }}</p>
+
+        <p><b>Role:</b> {{ row[2] }}</p>
+
+        <p><b>Level:</b> {{ row[3] }}</p>
+
+    </div>
+
+    {% endfor %}
+
+    <br><br>
+
+    <a href="/home">
+        Generate New Roadmap
+    </a>
+
+    <br><br>
+
+    <a href="/">
+        Logout
+    </a>
+
+</div>
+
+</body>
+
+</html>

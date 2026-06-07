@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Home</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="home-container">
+
+        <h1>SkillSync AI</h1>
+
+        <p>Generate Your Career Roadmap</p>
+
+        <form action="/result" method="POST">
+
+            <input type="text"
+                   name="skills"
+                   placeholder="Enter Your Skills">
+
+            <input list="roles"
+                   name="role"
+                   placeholder="Search Career Role">
+
+            <datalist id="roles">
+
+                <option value="Java Developer">
+
+                <option value="Python Developer">
+
+                <option value="Web Developer">
+
+                <option value="Frontend Developer">
+
+                <option value="Backend Developer">
+
+                <option value="Full Stack Developer">
+
+                <option value="Data Analyst">
+
+                <option value="Data Scientist">
+
+                <option value="AI Engineer">
+
+                <option value="Machine Learning Engineer">
+
+                <option value="Cyber Security Analyst">
+
+                <option value="Cloud Engineer">
+
+            </datalist>
+
+            <select name="level">
+
+                <option>Beginner</option>
+
+                <option>Intermediate</option>
+
+                <option>Advanced</option>
+
+            </select>
+
+            <button type="submit">
+
+                Generate Roadmap
+
+            </button>
+
+        </form>
+        
+
+    </div>
+
+</body>
+
+</html>

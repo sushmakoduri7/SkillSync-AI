@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Career Roadmap</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="result-container">
+
+<div class="roadmap-card">
+
+<h1>Career Roadmap</h1>
+
+<div class="info-box">
+
+    <h3>Selected Role</h3>
+    <p>{{ role }}</p>
+
+</div>
+
+<div class="info-box">
+
+    <h3>Experience Level</h3>
+    <p>{{ level }}</p>
+
+</div>
+
+
+
+{% if role == "Java Developer" %}
+
+<h2>Java Developer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>Learn Java Basics</li>
+    <li>Variables and Loops</li>
+    <li>Functions</li>
+    <li>Arrays</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>OOP Concepts</li>
+    <li>Collections Framework</li>
+    <li>Exception Handling</li>
+    <li>JDBC</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Spring Boot</li>
+    <li>REST APIs</li>
+    <li>Microservices</li>
+    <li>System Design</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Python Developer" %}
+
+<h2>Python Developer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>Python Basics</li>
+    <li>Loops and Functions</li>
+    <li>Lists and Dictionaries</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>OOP in Python</li>
+    <li>Flask Framework</li>
+    <li>APIs</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Django</li>
+    <li>Automation</li>
+    <li>Advanced Projects</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Web Developer" %}
+
+<h2>Web Developer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Basic JavaScript</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>Responsive Design</li>
+    <li>DOM Manipulation</li>
+    <li>Flask/React Basics</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Full Stack Development</li>
+    <li>Deployment</li>
+    <li>Authentication</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Data Analyst" %}
+
+<h2>Data Analyst Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>Excel Basics</li>
+    <li>Python Basics</li>
+    <li>Statistics</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>Pandas</li>
+    <li>NumPy</li>
+    <li>SQL</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Power BI</li>
+    <li>Machine Learning</li>
+    <li>Data Visualization</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "AI Engineer" %}
+
+<h2>AI Engineer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>Python Basics</li>
+    <li>Math for AI</li>
+    <li>Data Handling</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>Machine Learning</li>
+    <li>Deep Learning Basics</li>
+    <li>Scikit-Learn</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>TensorFlow/PyTorch</li>
+    <li>MLOps</li>
+    <li>AI Deployment</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Cyber Security Analyst" %}
+
+<h2>Cyber Security Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>Networking Basics</li>
+    <li>Linux Basics</li>
+    <li>Security Concepts</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>Ethical Hacking</li>
+    <li>Penetration Testing</li>
+    <li>Security Tools</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Cloud Security</li>
+    <li>Incident Response</li>
+    <li>Advanced Security Testing</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Full Stack Developer" %}
+
+<h2>Full Stack Developer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>HTML CSS JavaScript</li>
+    <li>Frontend Basics</li>
+    <li>Git and GitHub</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>React</li>
+    <li>Backend Development</li>
+    <li>Database Management</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Authentication</li>
+    <li>Deployment</li>
+    <li>System Design</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Cloud Engineer" %}
+
+<h2>Cloud Engineer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>Linux Basics</li>
+    <li>Networking</li>
+    <li>Cloud Concepts</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>AWS Basics</li>
+    <li>Azure/GCP</li>
+    <li>Cloud Storage</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Kubernetes</li>
+    <li>DevOps</li>
+    <li>CI/CD Pipelines</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Machine Learning Engineer" %}
+
+<h2>Machine Learning Engineer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>Python Basics</li>
+    <li>Statistics</li>
+    <li>NumPy and Pandas</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>Machine Learning Algorithms</li>
+    <li>Scikit-Learn</li>
+    <li>Model Training</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Deep Learning</li>
+    <li>TensorFlow/PyTorch</li>
+    <li>MLOps</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Backend Developer" %}
+
+<h2>Backend Developer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>Python/Java Basics</li>
+    <li>Functions and APIs</li>
+    <li>SQL Basics</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>Flask/Django/Spring Boot</li>
+    <li>REST APIs</li>
+    <li>Authentication</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Microservices</li>
+    <li>System Design</li>
+    <li>Deployment</li>
+</ul>
+{% endif %}
+
+
+
+{% elif role == "Frontend Developer" %}
+
+<h2>Frontend Developer Roadmap</h2>
+
+{% if level == "Beginner" %}
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript Basics</li>
+</ul>
+
+{% elif level == "Intermediate" %}
+<ul>
+    <li>Responsive Design</li>
+    <li>React Basics</li>
+    <li>APIs</li>
+</ul>
+
+{% else %}
+<ul>
+    <li>Advanced React</li>
+    <li>Performance Optimization</li>
+    <li>Deployment</li>
+</ul>
+{% endif %}
+
+
+
+{% else %}
+
+<h2>General Roadmap</h2>
+
+<ul>
+    <li>Learn Programming Basics</li>
+    <li>Build Projects</li>
+    <li>Practice DSA</li>
+    <li>Improve Communication Skills</li>
+</ul>
+
+{% endif %}
+
+
+<br><br>
+
+<a href="/history">
+    View Saved Roadmaps
+</a>
+
+<br><br>
+
+<a href="/">
+    Logout
+</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
+

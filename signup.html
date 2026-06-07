@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Signup</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Create Account</h1>
+
+    <form action="/signup" method="POST" onsubmit="return validateSignup()">
+
+        <input type="text"
+                name="name"
+                id="name"
+                placeholder="Enter Name">
+
+        <input type="email"
+               name="email"
+               id="email"
+               placeholder="Enter Email">
+
+        <input type="password"
+               name="password"
+               id="password"
+               placeholder="Enter Password">
+
+        <input type="password"
+               name="confirm"
+               id="confirm"
+               placeholder="Confirm Password">
+               
+        <button type="submit">
+            Create Account
+        </button>
+
+    </form>
+
+    <p id="error"
+       style="color:red;"></p>
+
+</div>
+
+```html id="2m7vpk"
+<script>
+
+function validateSignup(){
+
+    let name =
+    document.getElementById("name").value;
+
+    let email =
+    document.getElementById("email").value;
+
+    let password =
+    document.getElementById("password").value;
+
+    let confirm =
+    document.getElementById("confirm").value;
+
+    let error =
+    document.getElementById("error");
+
+    let capital =
+    /[A-Z]/.test(name);
+
+    if(name == "" ||
+       email == "" ||
+       password == "" ||
+       confirm == ""){
+
+        error.innerHTML =
+        "Please fill all details";
+
+        return false;
+    }
+
+    if(!capital){
+
+        error.innerHTML =
+        "Name should contain at least 1 capital letter";
+
+        return false;
+    }
+
+    if(password.length < 6){
+
+        error.innerHTML =
+        "Password should contain minimum 6 characters";
+
+        return false;
+    }
+
+    if(password != confirm){
+
+        error.innerHTML =
+        "Passwords do not match";
+
+        return false;
+    }
+
+    localStorage.setItem("email", email);
+    localStorage.setItem("password", password);
+
+    return true;
+}
+
+</script>
+
+
+</body>
+
+</html>
+
